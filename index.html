@@ -81,7 +81,7 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
 <h2>What I do</h2><p class="s">Three areas I work in</p>
 <div class="three">
 <div class="svc"><h3>Model optimization</h3><p>OpenVINO conversion, NNCF INT8 quantization and benchmarking across CPU, GPU and ASIC.</p></div>
-<div class="svc"><h3>Generative and agentic AI</h3><p>RAG, GraphRAG, LangGraph agents and MCP servers built for production use.</p></div>
+<div class="svc"><h3>Generative and agentic AI</h3><p>RAG, GraphRAG, LangGraph agents and MCP servers, with evaluation and guardrails.</p></div>
 <div class="svc"><h3>LLM inference and tuning</h3><p>vLLM and OpenVINO serving comparisons, plus LoRA and QLoRA fine-tuning.</p></div>
 </div></div></section>
 
@@ -96,21 +96,23 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
 <li>Benchmark latency, throughput and accuracy to choose the best speed-versus-accuracy trade-off before deployment.</li>
 <li>Evaluate vLLM and OpenVINO for LLM serving performance.</li>
 <li>Build and maintain the environment the client uses to run and validate AI models for their customers.</li>
-<li>Developed a Streamlit, Pydantic and LangGraph workflow that turns a company name into a structured AI partnership profile, using internal sources first and web search as a fallback.</li>
+<li>Develop a Streamlit, Pydantic and LangGraph workflow that turns a company name into a structured AI partnership profile, using internal sources first and web search as a fallback.</li>
 </ul></div></div></section>
 
 <section id="projects" class="alt"><div class="wrap">
 <h2>Projects</h2>
 <div class="chips" id="chips" role="group" aria-label="Filter projects">
-<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="rag">RAG and agents</button><button aria-pressed="false" data-f="inference">Inference and tuning</button><button aria-pressed="false" data-f="mlops">MLOps</button></div>
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="rag">RAG and agents</button><button aria-pressed="false" data-f="inference">Inference and tuning</button><button aria-pressed="false" data-f="mlops">MLOps</button><button aria-pressed="false" data-f="vision">Computer vision</button></div>
 <div class="grid" id="grid">
+<article class="card" data-t="rag"><h3>Agentic Research Assistant</h3><div class="stack">LangGraph, MCP, FastAPI, Qdrant, Langfuse, Docker</div><p>A production-style RAG assistant with PII masking, guardrails and automated evaluation. It passed 174 of 175 garak prompt-injection probes.</p><a href="https://github.com/aswathh/Agentic_Research_Assistant">View code</a></article>
 <article class="card" data-t="rag"><h3>GraphRAG E-commerce Recommender</h3><div class="stack">Neo4j AuraDB, Sentence Transformers, Llama 3.3 70B (Groq), Streamlit</div><p>Combines Cypher graph retrieval with vector search for personalized, explainable recommendations, with a custom LLM-as-a-Judge evaluator.</p><a href="https://github.com/aswathh/GraphRAG-Based_E-commerce_Recommendation_System">View code</a></article>
 <article class="card" data-t="rag"><h3>AI Code Review Agent</h3><div class="stack">LangChain (LCEL), FastAPI, Docker, Streamlit, Groq</div><p>Four tools for bug detection, security analysis, test generation and documentation, served through FastAPI and containerized.</p><a href="https://github.com/aswathh/AI-Code-Review-Agent">View code</a></article>
 <article class="card" data-t="rag"><h3>Agentic EDA Pipeline</h3><div class="stack">LangGraph, AWS Bedrock (Claude), Streamlit</div><p>Upload any dataset and the agent profiles and analyzes it end to end.</p><a href="https://github.com/aswathh/Agentic_AI_Pipeline_to_Automate_EDA">View code</a></article>
 <article class="card" data-t="rag"><h3>Enterprise and Self-Healing RAG</h3><div class="stack">LangChain, FAISS, ChromaDB</div><p>A document Q&amp;A pipeline, plus a self-correcting architecture that repairs weak retrievals automatically.</p><a href="https://github.com/aswathh/self_healing_RAG_system">View self-healing RAG</a></article>
 <article class="card" data-t="rag"><h3>Multi-Agent AI System</h3><div class="stack">LangGraph</div><p>Agent workflows with multi-step reasoning, tool use and state management.</p><a href="https://github.com/aswathh/Production-Level_Multi-Agent_AI-System">View code</a></article>
 <article class="card" data-t="rag"><h3>Model Context Protocol Servers</h3><div class="stack">FastMCP</div><p>Servers and agent-to-tool communication covering transports, sampling and elicitation.</p><a href="https://github.com/aswathh/MCP-Model_Context_Protocol">View code</a></article>
-<article class="card" data-t="inference"><h3>LLM Inference and Fine-Tuning</h3><div class="stack">vLLM, Hugging Face Transformers, PEFT (LoRA, QLoRA)</div><p>Benchmarked vLLM against standard Transformers inference, and fine-tuned open LLMs under limited GPU memory.</p></article>
+<article class="card" data-t="inference"><h3>LLM Inference and Fine-Tuning</h3><div class="stack">vLLM, Hugging Face Transformers, PEFT (LoRA, QLoRA)</div><p>Benchmarked vLLM against standard Transformers inference, and fine-tuned open LLMs under limited GPU memory.</p><a href="https://github.com/aswathh/VLLM_PROJECT">View code</a></article>
+<article class="card" data-t="vision"><h3>Steel Surface Defect Inspection</h3><div class="stack">PyTorch, TensorFlow, YOLO11, Faster R-CNN, ONNX, TFLite</div><p>Classification, object detection and anomaly detection on the NEU-DET dataset, with a Streamlit demo.</p><a href="https://github.com/aswathh/Steel-Surface-Defect-Inspection-System">View code</a></article>
 <article class="card" data-t="mlops"><h3>Kidney Disease Classification</h3><div class="stack">TensorFlow, MLflow, DVC, DagsHub</div><p>A CNN classifier with YAML-configured stages, data versioning and experiment tracking.</p><a href="https://github.com/aswathh/Kidney-Diseease-Classification-MLflow-DVC">View code</a></article>
 <article class="card" data-t="rag"><h3>AWS Bedrock Curriculum</h3><div class="stack">Foundation models, knowledge bases, guardrails, agents</div><p>Hands-on exercises across the Bedrock stack.</p><a href="https://github.com/aswathh/AWS_Bedrock">View code</a></article>
 </div></div></section>
@@ -119,12 +121,12 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
 <div class="about">
 <div><h2>About me</h2>
 <p>I’m an AI Engineer with <span id="yrs2">2.5+</span> years at Tata Consultancy Services, working on AI model optimization and inference acceleration for a multinational semiconductor client. I deploy and benchmark models across CPU, GPU and ASIC platforms.</p>
-<p>Outside client work I build Generative AI systems with RAG, GraphRAG, LangGraph and MCP, and publish my learning as guides with working code on GitHub. I’m Anthropic-certified in Model Context Protocol (Foundation and Advanced), and I hold a B.E. in Computer Science and Engineering from Rajalakshmi Institute of Technology, Chennai (2023, CGPA 8.33).</p></div>
+<p>Outside client work I build Generative AI systems with RAG, GraphRAG, LangGraph and MCP, and publish my learning as guides with working code on GitHub. I’m an Anthropic Claude Certified Developer (Foundations) and certified in Model Context Protocol (Foundation and Advanced). I hold a B.E. in Computer Science and Engineering from Rajalakshmi Institute of Technology, Chennai (2023, CGPA 8.33).</p></div>
 <div class="portrait photo" role="img" aria-label="Photo of Aswath Kumar"></div>
 </div>
 <div class="rings" id="rings">
 <div class="ring" data-p="83"><svg viewBox="0 0 110 110"><circle class="tr" cx="55" cy="55" r="48"/><circle class="fg" cx="55" cy="55" r="48"/></svg><div class="v">8.33</div><div class="l">CGPA out of 10</div></div>
-<div class="ring" data-p="100"><svg viewBox="0 0 110 110"><circle class="tr" cx="55" cy="55" r="48"/><circle class="fg" cx="55" cy="55" r="48"/></svg><div class="v">2</div><div class="l">Anthropic MCP certifications</div></div>
+<div class="ring" data-p="100"><svg viewBox="0 0 110 110"><circle class="tr" cx="55" cy="55" r="48"/><circle class="fg" cx="55" cy="55" r="48"/></svg><div class="v">3</div><div class="l">Anthropic certifications</div></div>
 <div class="ring" data-p="83"><svg viewBox="0 0 110 110"><circle class="tr" cx="55" cy="55" r="48"/><circle class="fg" cx="55" cy="55" r="48"/></svg><div class="v" id="yrs">2.5+</div><div class="l">Years at TCS</div></div>
 <div class="ring" data-p="100"><svg viewBox="0 0 110 110"><circle class="tr" cx="55" cy="55" r="48"/><circle class="fg" cx="55" cy="55" r="48"/></svg><div class="v">10</div><div class="l">RAG architectures documented</div></div>
 <div class="ring" data-p="85"><svg viewBox="0 0 110 110"><circle class="tr" cx="55" cy="55" r="48"/><circle class="fg" cx="55" cy="55" r="48"/></svg><div class="v">17</div><div class="l">LangGraph guide parts</div></div>
@@ -133,6 +135,7 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
 <div><h3>Optimization and inference</h3><p>OpenVINO, vLLM, NNCF, INT8 quantization, ONNX, benchmarking, CPU, GPU and ASIC deployment</p></div>
 <div><h3>Generative and agentic AI</h3><p>RAG, GraphRAG, LangChain, LangGraph, LlamaIndex, CrewAI, MCP, LLM-as-a-Judge</p></div>
 <div><h3>Training and ML</h3><p>LoRA, QLoRA, PEFT, Hugging Face, PyTorch, TensorFlow, Transformers, CNN, OpenCV</p></div>
+<div><h3>Evaluation and safety</h3><p>Ragas, DeepEval, Promptfoo, Langfuse, LangSmith, Guardrails AI, NeMo Guardrails, Presidio, garak</p></div>
 <div><h3>Data, backend and cloud</h3><p>Python, Pandas, FAISS, ChromaDB, Pinecone, Neo4j, FastAPI, Streamlit, Docker, Kubernetes, MLflow, AWS Bedrock and SageMaker</p></div>
 </div></div></section>
 
